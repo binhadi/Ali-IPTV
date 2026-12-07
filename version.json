@@ -1,0 +1,11 @@
+﻿{
+    "setupSha256":  "6b0eea67420462130a264b5cf3da610ea51c4451628b820338a0c41efe6c4024",
+    "setupFile":  "Ali IPTV 1.0.0 Setup.exe",
+    "version":  "1.0.0",
+    "notesAr":  "النسخة المثبتة والمحمولة النظيفة مع الرقابة الأبوية (قفل وإخفاء القوائم والأقسام برقم سري)، قائمة القنوات الشفافة بملء الشاشة، الاستيراد الذكي المصفى وتصدير JSON، والتحديث المباشر عبر GitHub.",
+    "portableFile":  "Ali IPTV 1.0.0 Portable Clean.exe",
+    "releaseDate":  "2026-12-07",
+    "portableSha256":  "9f35d83acdab1a071c237f197a46e4ab9a2edf90496cbd5a1a98d1549711935a",
+    "app":  "Ali IPTV",
+    "notesEn":  "Clean installer and portable editions with parental PIN locks, category/section hiding, fullscreen transparent channels, smart file import \u0026 JSON export, and GitHub direct updater (binhadi/Ali-IPTV)."
+}

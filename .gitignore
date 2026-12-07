@@ -1,0 +1,11 @@
+*.exe
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+data/
+src/
+tests/
+node_modules/
+.env
+*.log

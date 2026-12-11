@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "bcc0be817c7c3addd8a6e75f1a0fa03fe8e93fc10142a4daa40476e9d4c6a140",
-    "setupFile":  "Ali IPTV 1.0.1 Setup.exe",
-    "version":  "1.0.1",
-    "notesAr":  "v1.0.1: تحديث الاشتراكات على مراحل (مباشر ثم أفلام ثم مسلسلات ثم EPG) مع تفريغ WAL وتهدئة بين المراحل، أزرار تحديث منفردة لكل قسم، وزر إيقاف التحديث.",
-    "portableFile":  "Ali IPTV 1.0.1 Portable Clean.exe",
-    "releaseDate":  "2026-12-10",
-    "portableSha256":  "a715a2740b7bcfbd43f38a5d293b90e7c54bf157a8da59b3ef8f9670949c8db3",
+    "setupSha256":  "aa7d6024e3f69e8e6de961c679025bc596a973b0ea95a5c3163a7d116081fe6f",
+    "setupFile":  "Ali IPTV 1.1.0 Setup.exe",
+    "version":  "1.1.0",
+    "notesAr":  "v1.1.0: شاشة رئيسية احترافية (جدول مباريات اليوم عبر ESPN، أحدث الأفلام، أحدث المسلسلات)، مع ميزة الحسابات المفضلة والتبديل السريع من قائمة الاشتراكات وقائمة المشاهدة.",
+    "portableFile":  "Ali IPTV 1.1.0 Portable Clean.exe",
+    "releaseDate":  "2026-12-11",
+    "portableSha256":  "70fee9ff8ef6ffe902f348779f0f834ffcf617b22827bab8ad48217472a96c7c",
     "app":  "Ali IPTV",
-    "notesEn":  "v1.0.1: Staged catalog sync (Live -\u003e Movies -\u003e Series -\u003e EPG) with per-stage WAL checkpoints, cooldown pauses, single-stage update buttons, and Stop Sync control."
+    "notesEn":  "v1.1.0: New Smart Home Dashboard (Today\u0027s Football Matches via ESPN, Latest Movies \u0026 Latest Series), plus Favorite Accounts pinning \u0026 one-click switching from Accounts and the watching sidebar."
 }

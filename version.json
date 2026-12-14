@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "7b2e2be31dba690cf4d30c966fb66ec24e5319cd42c50dbee16b9fed6f965c15",
-    "setupFile":  "Ali IPTV 1.1.4 Setup.exe",
-    "version":  "1.1.4",
-    "notesAr":  "v1.1.4: إصلاح نفاد الذاكرة (OutOfMemoryError) عند تحميل قوائم التشغيل الكبيرة على الأندرويد عبر البث التدريجي وسحب البيانات مجزّأً وتفعيل الذاكرة الموسعة.",
-    "portableFile":  "Ali IPTV 1.1.4 Portable Clean.exe",
+    "setupSha256":  "d6a66c214e729ab6484e62186ff22f849d44a8e8b26e08e57f1acd8b930c7373",
+    "setupFile":  "Ali IPTV 1.1.5 Setup.exe",
+    "version":  "1.1.5",
+    "notesAr":  "v1.1.5: إصلاح ExceptionInInitializerError في مشغل الأندرويد عند فتح البث المباشر أو الأفلام (استبدال الأنماط النمطية في مدير الترجمة ليتوافق مع محرك أندرويد ICU بالكامل).",
+    "portableFile":  "Ali IPTV 1.1.5 Portable Clean.exe",
     "releaseDate":  "2026-12-14",
-    "portableSha256":  "264073784f7f39cba7bbe97c52c2a95a9d1ff69b5eae8ee3eaf7f9da41285a59",
+    "portableSha256":  "5e0d7807af81755f5392f5cb40cf5c1b895473c222328f8897eebaf1a29f729d",
     "app":  "Ali IPTV",
-    "notesEn":  "v1.1.4: Fixed OutOfMemoryError on Android when loading huge playlists via streaming cap (18 MB newline-aligned), chunked WebView body transfer, and largeHeap enabled."
+    "notesEn":  "v1.1.5: Fixed ExceptionInInitializerError crash in Android PlayerActivity when launching Live TV or VOD (replaced ICU-incompatible bracket regexes in SubtitleSupport with safe character scanning)."
 }

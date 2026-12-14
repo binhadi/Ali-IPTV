@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "330aca74878bfd36fecfbbf54d6c1abb64adabf315dad9e54826a30ef5c546f2",
-    "setupFile":  "Ali IPTV 1.1.0 Setup.exe",
-    "version":  "1.1.0",
-    "notesAr":  "v1.1.0: شاشة رئيسية احترافية (جدول مباريات اليوم عبر ESPN، أحدث الأفلام، أحدث المسلسلات)، مع ميزة الحسابات المفضلة والتبديل السريع من قائمة الاشتراكات وقائمة المشاهدة.",
-    "portableFile":  "Ali IPTV 1.1.0 Portable Clean.exe",
+    "setupSha256":  "7724b0780d112b0682de5a80ff75ca3757ee8f6499afbf2bf81066eb4c509415",
+    "setupFile":  "Ali IPTV 1.1.1 Setup.exe",
+    "version":  "1.1.1",
+    "notesAr":  "v1.1.1: دعم الترجمة الخارجية الكاملة (.srt/.vtt والبحث التلقائي أونلاين) على جميع المنصات بما فيها مشغل الأندرويد، تحسين المزامنة السحابية الثنائية من الشاشة، إخفاء أزرار التصدير في التلفاز، وتحسين تحديث النسخة المحمولة.",
+    "portableFile":  "Ali IPTV 1.1.1 Portable Clean.exe",
     "releaseDate":  "2026-12-14",
-    "portableSha256":  "28fd1582f5ae6233f0c5603768de4981fbb2ee7de8baab1f32c666caf01cc1b5",
+    "portableSha256":  "1403d0397ff31244aea68ede7f60d1dd1a65c24e6a5fd9ee19e8cb53ab022981",
     "app":  "Ali IPTV",
-    "notesEn":  "v1.1.0: New Smart Home Dashboard (Today\u0027s Football Matches via ESPN, Latest Movies \u0026 Latest Series), plus Favorite Accounts pinning \u0026 one-click switching from Accounts and the watching sidebar."
+    "notesEn":  "v1.1.1: External Subtitles (.srt/.vtt \u0026 online search) across all platforms including Native Android ExoPlayer, 2-way Cloudflare sync fixes, TV UI cleanup, and hardened Portable self-update."
 }

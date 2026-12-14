@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "a4d73e3ed0d564998739e02c42942cafc147f0e72c6f7aabcbe7f3711de009fd",
-    "setupFile":  "Ali IPTV 1.1.1 Setup.exe",
-    "version":  "1.1.1",
-    "notesAr":  "v1.1.1: دعم الترجمة الخارجية الكاملة (.srt/.vtt والبحث التلقائي أونلاين) على جميع المنصات بما فيها مشغل الأندرويد، تحسين المزامنة السحابية الثنائية من الشاشة، إخفاء أزرار التصدير في التلفاز، وتحسين تحديث النسخة المحمولة.",
-    "portableFile":  "Ali IPTV 1.1.1 Portable Clean.exe",
+    "setupSha256":  "2ec9b84d6f2d315e3482dc0c705e93bfe3200b0cfbc8b11c38aa74d927bc813a",
+    "setupFile":  "Ali IPTV 1.1.2 Setup.exe",
+    "version":  "1.1.2",
+    "notesAr":  "v1.1.2: إصلاح الإغلاق الفوري عند فتح قنوات البث المباشر على الأندرويد (نقل بيانات القنوات بأمان وتنظيف ترويسات البث ومعالجة الأخطاء)، مع كافة مميزات الترجمة والمزامنة الثنائية.",
+    "portableFile":  "Ali IPTV 1.1.2 Portable Clean.exe",
     "releaseDate":  "2026-12-14",
-    "portableSha256":  "948f670e214528fe2b6ff4c87e401fdcc6bd786ab9c756d453b56d17b1ca865d",
+    "portableSha256":  "131f62d5ff2334523c3923f15d2381f7882674235af9d35977aaebf091d7e340",
     "app":  "Ali IPTV",
-    "notesEn":  "v1.1.1: External Subtitles (.srt/.vtt \u0026 online search) across all platforms including Native Android ExoPlayer, 2-way Cloudflare sync fixes, TV UI cleanup, and hardened Portable self-update."
+    "notesEn":  "v1.1.2: Fixed immediate crash when opening Live TV channels on Android (safe payload handoff, header/pipe URL sanitization, and hardened ExoPlayer error handling), plus all Subtitle \u0026 2-way Sync updates."
 }

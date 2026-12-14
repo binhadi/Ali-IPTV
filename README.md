@@ -9,8 +9,8 @@
 ## التحميل المباشر (Windows x64)
 من صفحة الإصدارات: [GitHub Releases — Ali IPTV](https://github.com/binhadi/Ali-IPTV/releases/latest)
 
-- **نسخة التثبيت الكاملة (Setup Installer)**: `Ali IPTV 1.1.1 Setup.exe`
-- **النسخة المحمولة النظيفة (Portable Single-EXE)**: `Ali IPTV 1.1.1 Portable Clean.exe`
+- **نسخة التثبيت الكاملة (Setup Installer)**: `Ali IPTV 1.1.2 Setup.exe`
+- **النسخة المحمولة النظيفة (Portable Single-EXE)**: `Ali IPTV 1.1.2 Portable Clean.exe`
 - **أداة التثبيت التلقائي للتلفاز الذكي (Samsung & LG)**: `Ali IPTV TV Installer.exe` *(يكتشف الشاشة تلقائياً ويتأكد من المتطلبات ويثبت التطبيق بدون خبرة)*
 
 ---

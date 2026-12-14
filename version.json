@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "ccf04d40e12d71853306022b10957883e39976ed944ce8e24b20c97b612d0498",
-    "setupFile":  "Ali IPTV 1.1.3 Setup.exe",
-    "version":  "1.1.3",
-    "notesAr":  "v1.1.3: تحويل تلقائي من HTTPS إلى HTTP عند خطأ TLS (مثل المنافذ غير المشفرة كـ 2082)، وإصلاح عرض حقول إضافة الاشتراك على الجوال مع إتاحة زر QR بمساحة كاملة.",
-    "portableFile":  "Ali IPTV 1.1.3 Portable Clean.exe",
+    "setupSha256":  "7b2e2be31dba690cf4d30c966fb66ec24e5319cd42c50dbee16b9fed6f965c15",
+    "setupFile":  "Ali IPTV 1.1.4 Setup.exe",
+    "version":  "1.1.4",
+    "notesAr":  "v1.1.4: إصلاح نفاد الذاكرة (OutOfMemoryError) عند تحميل قوائم التشغيل الكبيرة على الأندرويد عبر البث التدريجي وسحب البيانات مجزّأً وتفعيل الذاكرة الموسعة.",
+    "portableFile":  "Ali IPTV 1.1.4 Portable Clean.exe",
     "releaseDate":  "2026-12-14",
-    "portableSha256":  "e384339ffe109c1048f48deecfb52150e1b63cf91972d89f61dd476311a83476",
+    "portableSha256":  "264073784f7f39cba7bbe97c52c2a95a9d1ff69b5eae8ee3eaf7f9da41285a59",
     "app":  "Ali IPTV",
-    "notesEn":  "v1.1.3: Automatic HTTPS-to-HTTP fallback on TLS packet header errors (e.g. port 2082), and fixed mobile Add Subscription modal layout so form fields stay spacious above the collapsible QR box."
+    "notesEn":  "v1.1.4: Fixed OutOfMemoryError on Android when loading huge playlists via streaming cap (18 MB newline-aligned), chunked WebView body transfer, and largeHeap enabled."
 }

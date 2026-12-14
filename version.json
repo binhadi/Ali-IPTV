@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "2ec9b84d6f2d315e3482dc0c705e93bfe3200b0cfbc8b11c38aa74d927bc813a",
-    "setupFile":  "Ali IPTV 1.1.2 Setup.exe",
-    "version":  "1.1.2",
-    "notesAr":  "v1.1.2: إصلاح الإغلاق الفوري عند فتح قنوات البث المباشر على الأندرويد (نقل بيانات القنوات بأمان وتنظيف ترويسات البث ومعالجة الأخطاء)، مع كافة مميزات الترجمة والمزامنة الثنائية.",
-    "portableFile":  "Ali IPTV 1.1.2 Portable Clean.exe",
+    "setupSha256":  "ccf04d40e12d71853306022b10957883e39976ed944ce8e24b20c97b612d0498",
+    "setupFile":  "Ali IPTV 1.1.3 Setup.exe",
+    "version":  "1.1.3",
+    "notesAr":  "v1.1.3: تحويل تلقائي من HTTPS إلى HTTP عند خطأ TLS (مثل المنافذ غير المشفرة كـ 2082)، وإصلاح عرض حقول إضافة الاشتراك على الجوال مع إتاحة زر QR بمساحة كاملة.",
+    "portableFile":  "Ali IPTV 1.1.3 Portable Clean.exe",
     "releaseDate":  "2026-12-14",
-    "portableSha256":  "131f62d5ff2334523c3923f15d2381f7882674235af9d35977aaebf091d7e340",
+    "portableSha256":  "e384339ffe109c1048f48deecfb52150e1b63cf91972d89f61dd476311a83476",
     "app":  "Ali IPTV",
-    "notesEn":  "v1.1.2: Fixed immediate crash when opening Live TV channels on Android (safe payload handoff, header/pipe URL sanitization, and hardened ExoPlayer error handling), plus all Subtitle \u0026 2-way Sync updates."
+    "notesEn":  "v1.1.3: Automatic HTTPS-to-HTTP fallback on TLS packet header errors (e.g. port 2082), and fixed mobile Add Subscription modal layout so form fields stay spacious above the collapsible QR box."
 }

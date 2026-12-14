@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "aa7d6024e3f69e8e6de961c679025bc596a973b0ea95a5c3163a7d116081fe6f",
+    "setupSha256":  "330aca74878bfd36fecfbbf54d6c1abb64adabf315dad9e54826a30ef5c546f2",
     "setupFile":  "Ali IPTV 1.1.0 Setup.exe",
     "version":  "1.1.0",
     "notesAr":  "v1.1.0: شاشة رئيسية احترافية (جدول مباريات اليوم عبر ESPN، أحدث الأفلام، أحدث المسلسلات)، مع ميزة الحسابات المفضلة والتبديل السريع من قائمة الاشتراكات وقائمة المشاهدة.",
     "portableFile":  "Ali IPTV 1.1.0 Portable Clean.exe",
-    "releaseDate":  "2026-12-11",
-    "portableSha256":  "70fee9ff8ef6ffe902f348779f0f834ffcf617b22827bab8ad48217472a96c7c",
+    "releaseDate":  "2026-12-14",
+    "portableSha256":  "28fd1582f5ae6233f0c5603768de4981fbb2ee7de8baab1f32c666caf01cc1b5",
     "app":  "Ali IPTV",
     "notesEn":  "v1.1.0: New Smart Home Dashboard (Today\u0027s Football Matches via ESPN, Latest Movies \u0026 Latest Series), plus Favorite Accounts pinning \u0026 one-click switching from Accounts and the watching sidebar."
 }

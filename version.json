@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "24273adbfa0ea81aa78e05c58778a9c1b8a0c1309b754481a0088719be945ef6",
-    "setupFile":  "Ali IPTV 1.1.7 Setup.exe",
-    "version":  "1.1.7",
-    "notesAr":  "v1.1.7: تثبيت الشريط العلوي لصفحة الاشتراكات (الإضافة، الاستيراد، البحث، الفلاتر، والتحديد)، إضافة نظام تعدد قواعد البيانات المنفصلة (database1، database2...) مع النسخ الانتقائي بين القواعد، تحديد وحذف الاشتراكات المفلترة دفعة واحدة، إصلاح جلب وعرض تاريخ الانتهاء لروابط M3U وبورتالات Stalker/MAC وXtream مع زر فحص الصلاحية والتاريخ، وعرض مدة وتاريخ الانتهاء في أعلى الصفحة الرئيسية.",
-    "portableFile":  "Ali IPTV 1.1.7 Portable Clean.exe",
+    "setupSha256":  "0c2e65deed670191516f669540fad05ae89206123bed6cc9dee72be0c9e59606",
+    "setupFile":  "Ali IPTV 1.1.8 Setup.exe",
+    "version":  "1.1.8",
+    "notesAr":  "v1.1.8: تجاوز حظر User-Agent في سيرفرات البث التي ترجع خطأ 403 بالاعتماد على وكيل مشغل IPTV والتبديل التلقائي عند 403، إصلاح جلب وعرض عدد الأجهزة المسموحة (max_connections) وحالة الاتصال المباشر على أجهزة أخرى بجانب تاريخ الانتهاء في الرئيسية والاشتراكات، وإضافة قائمة الاشتراكات المحذوفة (سلة المحذوفات) للاسترجاع أو الحذف النهائي.",
+    "portableFile":  "Ali IPTV 1.1.8 Portable Clean.exe",
     "releaseDate":  "2026-12-27",
-    "portableSha256":  "109cbc97ecfff8da206d322e039751ea4187387a7dab4912b8b1d216774cb800",
+    "portableSha256":  "5c0b31a9a60acde324f40cbf78c6c3b4bf733c2a71d7d635b5ed06b9539c1d48",
     "app":  "Ali IPTV",
-    "notesEn":  "v1.1.7: Pinned top toolbar in Subscriptions, isolated multi-database profiles (database1, database2...) with selective cross-DB copy, filtered select-all and atomic bulk delete, fixed M3U/Stalker/Xtream expiry date extraction and one-click recheck, plus active subscription expiry badge on Home."
+    "notesEn":  "v1.1.8: Fixed HTTP 403 stream blocks caused by server User-Agent filtering (defaults to IPTVSmartersPlayer + automatic 403 player UA fallback chain in local proxy), fixed max_connections extraction across Xtream/M3U/Stalker with live device slots & in-use status badges, and added Deleted Subscriptions Trash bin with Restore / Permanent Delete / Empty Trash."
 }

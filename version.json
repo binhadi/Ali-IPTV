@@ -1,11 +1,11 @@
 ﻿{
-    "setupSha256":  "fd1506ed95044e577ebe1c6e9ba7ddf4743bcffa5fc23b6b6f18fdb5f253a8cd",
-    "setupFile":  "Ali IPTV 1.1.6 Setup.exe",
-    "version":  "1.1.6",
-    "notesAr":  "v1.1.6: إصلاح تشغيل اشتراكات Stalker / MAC (القنوات المباشرة، الأفلام، والمسلسلات): تجاوز خطأ HTTP 403 بالاعتماد على الرابط المباشر في cmd، إصلاح جلب ملفات حلقات Ministra v5، منع خلط تفاصيل الأفلام عند تجاهل movie_id، ومعالجة تحويلات 302 بالروابط العربية في البروكسي وFFmpeg.",
-    "portableFile":  "Ali IPTV 1.1.6 Portable Clean.exe",
-    "releaseDate":  "2026-12-17",
-    "portableSha256":  "fcafc606a4d74bcdc6b1e1607d812353636056b5d83ec329afa10355fe305196",
+    "setupSha256":  "24273adbfa0ea81aa78e05c58778a9c1b8a0c1309b754481a0088719be945ef6",
+    "setupFile":  "Ali IPTV 1.1.7 Setup.exe",
+    "version":  "1.1.7",
+    "notesAr":  "v1.1.7: تثبيت الشريط العلوي لصفحة الاشتراكات (الإضافة، الاستيراد، البحث، الفلاتر، والتحديد)، إضافة نظام تعدد قواعد البيانات المنفصلة (database1، database2...) مع النسخ الانتقائي بين القواعد، تحديد وحذف الاشتراكات المفلترة دفعة واحدة، إصلاح جلب وعرض تاريخ الانتهاء لروابط M3U وبورتالات Stalker/MAC وXtream مع زر فحص الصلاحية والتاريخ، وعرض مدة وتاريخ الانتهاء في أعلى الصفحة الرئيسية.",
+    "portableFile":  "Ali IPTV 1.1.7 Portable Clean.exe",
+    "releaseDate":  "2026-12-27",
+    "portableSha256":  "109cbc97ecfff8da206d322e039751ea4187387a7dab4912b8b1d216774cb800",
     "app":  "Ali IPTV",
-    "notesEn":  "v1.1.6: Fixed Stalker / MAC playback across Live TV, Movies, and Series (direct cmd URL fallback when create_link returns HTTP 403, Ministra v5 episode file lookup, fetchVodDetail ID match guard, and UTF-8 302 redirects + direct FFmpeg proxy remux)."
+    "notesEn":  "v1.1.7: Pinned top toolbar in Subscriptions, isolated multi-database profiles (database1, database2...) with selective cross-DB copy, filtered select-all and atomic bulk delete, fixed M3U/Stalker/Xtream expiry date extraction and one-click recheck, plus active subscription expiry badge on Home."
 }
